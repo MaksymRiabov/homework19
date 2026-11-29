@@ -26,6 +26,8 @@ function replaceProduct(array, oldProduct, newProduct) {
   const productIndex = array.indexOf(oldProduct);
   if (productIndex !== -1) {
     array.splice(productIndex, 1, newProduct);
+  } else {
+    console.log('Product not found');
   }
 }
 
@@ -81,7 +83,7 @@ function removeLowestScore(array) {
     }
   }
   const indexOfLowest = array.indexOf(currentLowest);
-  const lowest = Number(array.splice(indexOfLowest, 1));
+  const lowest = array[indexOfLowest];
   return lowest;
 }
 
