@@ -84,6 +84,7 @@ function removeLowestScore(array) {
   }
   const indexOfLowest = array.indexOf(currentLowest);
   const lowest = array[indexOfLowest];
+  array.splice(indexOfLowest, 1);
   return lowest;
 }
 
