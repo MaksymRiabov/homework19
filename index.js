@@ -84,7 +84,6 @@ function removeLowestScore(array) {
   }
   const indexOfLowest = array.indexOf(currentLowest);
   const lowest = array[indexOfLowest];
-  array.splice(indexOfLowest, 1);
   return lowest;
 }
 
@@ -126,7 +125,9 @@ function removeMessage(string, message) {
 console.log(getMessages(messages));
 console.log(getMessagesCount(messages));
 console.log(findMessage(messages, 'Hola'));
+console.log(findMessage(messages, 'Hello'));
 console.log(removeMessage(messages, 'Welcome'));
+console.log(removeMessage(messages, 'See you tomorrow'));
 
 // Завдання 4
 const clients = ['Anna', 'John', 'Kate', 'Michael', 'Sophia'];
