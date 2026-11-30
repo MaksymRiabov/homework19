@@ -84,6 +84,7 @@ function removeLowestScore(array) {
   }
   const indexOfLowest = array.indexOf(currentLowest);
   const lowest = array[indexOfLowest];
+  array.splice(indexOfLowest, 1);
   return lowest;
 }
 
@@ -91,6 +92,7 @@ getScores(scores);
 console.log(getPassedScores(scores));
 console.log(getTopScores(scores, 3));
 console.log(removeLowestScore(scores));
+console.log(scores);
 
 // Завдання 3
 const messages = 'Hello|How are you?|See you tomorrow|Good morning|Thank you';
